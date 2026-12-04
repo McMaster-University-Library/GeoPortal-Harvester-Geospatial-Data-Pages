@@ -1,14 +1,21 @@
 Nid,Title,Year,Author,Format,Who Can Use This Data,URL,Abstract,Metadata,How to Cite This,Scholars Geoportal URL,Geospatial Availability,Geospatial Subjects New,Geospatial Geography,Geospatial Formats,Filepath,field_geospatial_image_alt,field_geospatial_image_title,SGP_id,Projection,Datum,Entry Date,File Location,File Size
-,Great Lakes Aquatic Habitat Framework (GLAHF),Various,"Department of Fisheries and Wildlife, Michigan State University, Institute for Fisheries Research","Shapefile (.shp), GeoJSON, Comma Separated Values (.csv), Keyhole Markup Language (KML), File Geodatabase (.gdb), Image Service",Public,https://hub.glahf.org/,"<p>Ecological data for the Great Lakes.</p>
-<p>Data themes include:</p>
+,City of Mississauga LiDAR Tile Index,2021-2025,City of Mississauga,LAS zip (.laz),Public,https://data.mississauga.ca/datasets/mississauga::lidar-tile-index/,"<p>The LiDAR Tile Index contain links to download the individual LiDAR point cloud tiles starting from 2021 and on wards.</p>
+<p>The LiDAR Tile Index will be updated as LiDAR data is received and made available for download. Currently the available years are from 2021 to 2025.</p>",<p>Metadata for the LiDAR tile index is available at https://www.arcgis.com/sharing/rest/content/items/20fbfc18f7244dc5bbff15f71b72ce08/info/metadata/metadata.xml?format=default&output=html</p>,"APA format: City of Mississauga. (2025). LiDAR Tile Index (Temporal coverage: 2025; Version 2025) [Data set: LAS/LAZ]. City of Mississauga. Retrieved July 1, 2026, from https://data.mississauga.ca/datasets/mississauga::lidar-tile-index/",,Internet,Remote Sensing and Air Photos,Ontario,Raster,,,,,,,,,
+,City of Hamilton LiDAR,2026,City of Hamilton,LAS,McMaster Students / Staff / Faculty only,,"<p>Raw and processed LiDAR data for the City of Hamilton.</p>
+<p>The processed LiDAR data is available in a geodatabase and consists of the following feature classes:</p>
 <ul>
-<li>Administrative</li>
-<li>Biological</li>
-<li>Environmental and Chemical</li>
-<li>Geomorphology</li>
-<li>Hydrology</li>
-<li>Landscape</li>
-<li>Mechanical Energy</li>
-<li>Temperature Energy</li>
-</ul>",<p>Provided with each dataset.</p>,,,Internet,Boundaries||Climate||Portals||Topography||Water Resources,Ontario||USA,Vector|Raster,,,,,,,,,
-,DMTI CanMaps Content and Postal Content Suite 2025 - full series,2025,DMTI Spatial Inc.,Various geospatial formats available.,McMaster Students / Staff / Faculty only. Login required for off-campus access.,"<p><a href=""http://geo.scholarsportal.info/#r/details/_uri@=1677704031"">Access this resource</a> on Scholars Geoportal.</p>","<p><b>--------------------------------------------------------------------</b></p> <p><big><b>Important Notice</b></big></p><p>The DMTI CMCS and CMPCS 2025.3 datasets are only available by request from students, staff, and faculty of subscribing institutions. Please email <b>geoportal@scholarsportal.info</b> to request access to the latest data.</p> <p><b>--------------------------------------------------------------------</b></p> <p>The DMTI CanMap Content Suite (CMCS) and CanMap Postal Content Suite (CMPCS) 2025.3 is a comprehensive geospatial dataset designed to support a wide range of applications in geographic information systems (GIS). This dataset includes over 300 layers of detailed mapping information, making it a valuable resource for urban planning, infrastructure management, environmental monitoring, and emergency response.</p> <p>The current version of the CMCS and the CMPCS include updates to road networks, address points, and postal code boundaries, reflecting new developments and changes in infrastructure.</p> <p>Key components:</p> <ul> <li><b>CanMap Streetfiles</b>: Detailed street-level data, including road networks, transportation routes, and address ranges. Useful in navigation, route optimization, and logistics planning.</li> <li><b>Postal Code Suite OM</b>: Postal code information, including six-digit postal code boundaries, delivery mode types, and point of call (POC) data. Useful for precise location-based analysis.</li> <li><b>Address Points</b>: Geocoded address information.</li> <li><b>Natural Features Data</b>: Includes information on rivers, lakes, parks, and other natural landmarks. Useful in environmental studies and land use planning.</li> <li><b>Emergency Services Locations</b>: Data includes the locations of hospitals, fire stations, police stations, and other critical services.</li> <li><b>Political and Census Boundaries</b>: Provides detailed information on electoral districts, municipal boundaries, and census divisions. Supports demographic analysis and policy development.</li> </ul> <p>The following postal code data (down to the neighborhood level) is included in this dataset as part of the DMTI CMPCS collection:</p> <ul> <li><b>Urban and Rural Six-Digit (FSA LDU) Boundaries</b>: Precise delineation of postal code areas.</li> <li><b>Full Point of Call (POC) Information</b>: Includes detailed delivery mode types, such as residential, business, and community mailboxes.</li> <li><b>Forward Sortation Areas (FSAs)</b>: Larger postal code areas useful for regional analysis.</li> </ul>",,"<p>DMTI Spatial Inc. <em>DMTI CanMaps Content and Postal Content Suite 2025 - full series</em> [digital resource: vector]. DMTI Spatial Inc., 2025. Retrieved from http://geo.scholarsportal.info/#r/details/_uri@=1677704031.</p>","<p><a href=""http://geo.scholarsportal.info/#r/details/_uri@=1677704031"">Access this resource</a> on Scholars Geoportal.</p>",Internet,Human Environment,Canada,vector,,,,1677704031,,,,,,,
+<li>Walkways</li>
+<li>Tree canopy</li>
+<li>Trails</li>
+<li>Sidewalks</li>
+<li>Road edges</li>
+<li>Rivers and streams</li>
+<li>Railway</li>
+<li>Parking</li>
+<li>Lakes and ponds</li>
+<li>Driveways</li>
+</ul>
+<p>The raw data are available in 500m sq. tiles. To help determine which tiles cover your study area, use the <a href=""https://geohub.lio.gov.on.ca/datasets/d8c066c6150e4a849d12d95f213d515e/about"">Ontario Classified Point Cloud (Lidar-Derived) Tile Index </a> available through the Ontario GeoHub.</p>",No metadata provided.,,,Library,Remote Sensing and Air Photos,Hamilton,Raster,,,,,,,,,
+,City of Mississauga Planimetric Dataset: Trees,2020-2024,City of Mississauga,File Geodatabase (.gdb),McMaster Students / Staff / Faculty only,,"<p>Point data for the locations of trees within the city of Mississauga.</p>
+<p>No attributes are included, only the locations of trees for each year between 2020 and 2024.</p>
+<p>Additional planimetric points, lines, and shapes are available through the City of Mississauga open data portal.</p>",No metadata provided.,,,Library,Physical Environment,Ontario,Vector,,,,,,,,,
